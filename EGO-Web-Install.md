@@ -63,3 +63,7 @@ sudo /opt/local/apache2/bin/apachectl restart
 Boom.
 
 
+
+
+In production, ego_web is in `/var/www/html/`
+
