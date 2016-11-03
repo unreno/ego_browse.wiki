@@ -22,7 +22,6 @@ MariaDB [egoweb]> show tables;
 | otherSpecify           |
 | question               |
 | questionOption         |
-| schema_migrations      |
 | session                |
 | study                  |
 | tbl_migration          |

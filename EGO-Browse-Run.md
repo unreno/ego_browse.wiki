@@ -1,5 +1,5 @@
 
-Adding `export RAILS_ENV=production` to your ~/.bashrc or ~/.bash_profile is prefered but
+Adding `export RAILS_ENV=production` to your `~/.bashrc` or `~/.bash_profile` is prefered but
 the development and production servers are set to the same so should work either way.
 This option could be set in the call as well with the option `--environment production`.
 
