@@ -22,7 +22,7 @@ AllowOverride All
 
 
 
-`sudo cp /opt/local/etc/php70/php.ini.development /opt/local/etc/php70/php.ini`
+`sudo cp /opt/local/etc/php70/php.ini-development /opt/local/etc/php70/php.ini`
 
 `sudo vi /opt/local/etc/php70/php.ini`
 Uncommented `extension=php_pdo_mysql.dll` (actually, this is irrelevant)
