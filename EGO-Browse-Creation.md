@@ -35,6 +35,19 @@ I only wanted to browse existing, so I deleted all routes, actions, views and te
 rails generate scaffold EligibilityScreening how_learned:string{20} how_learned_other:string age:string{5} sex:string{5} race:string{5} race_other:string children:string{5} seen_pcp:string{5} marital:string{10} tested_hiv:string{5} tested_hiv_result:string{10} partner_count:string{10} injection_drugs:string{5} partner_injection_drugs:string{5} partner_noninjection_drugs:string{5} partner_hiv_positive:string{10} partner_other_partners:string{5} partner_traded_sex:string{5} partner_man_men:string{5} eligible_q_8_15:string{5} where_live:string{5} where_live_other:string willing_to_refer:string{5} matched_to_ego:string{5} eligible:string{5} name_of_screener:string location_of_screening:string date_of_screening:date time_of_screening:time  referred_for_interview:string{5} referred_appointment_date:date referred_appointment_time:time reason_for_refusal:string{50} reason_for_refusal_other:string --no-assets --no-jbuilder
 
 rails generate scaffold ContactInformation first_name:string middle_name:string last_name:string alternate_names:string dob:date primary_phone_number:string primary_phone_type:string{5} primary_phone_message:string{1} primary_phone_text:string{1} secondary_phone_number:string secondary_phone_type:string{5} secondary_phone_message:string{1} secondary_phone_text:string{1} tertiary_phone_number:string tertiary_phone_type:string{5} tertiary_phone_message:string{1} tertiary_phone_text:string{1} primary_address:string primary_city:string primary_state:string{5} primary_zip:string{10} secondary_address:string secondary_city:string secondary_state:string{5} secondary_zip:string{10} ok_to_mail_negative_test_result:string{1} email:string other_person_relationship:string other_person_phone:string other_person_ok_to_pass_message:string{1} referral_source:string height:string build:string age:integer race:string eye_color:string hair:string other_identifying_marks:string --no-assets --no-jbuilder
+
+rails generate model RailsUser login:string crypted_password:string password_salt:string persistence_token:string single_access_token:string perishable_token:string login_count:integer failed_login_count:integer last_request_at:datetime current_login_at:datetime last_login_at:datetime current_login_ip:string last_login_ip:string
+
+rails generate scaffold TestingFacilitation date_of_visit:date participant_id:string staff_person:string agree_to_use_home_test_kit_at_site:string{10} agree_to_use_home_test_kit_at_site_refusal_reason:string agree_to_take_test_kit_home:string{10} agree_to_take_test_kit_home_refusal_reason:string agree_to_tell_result_of_home_test_kit:string{10} agree_to_tell_result_of_home_test_kit_refusal_reason:string result_of_home_test_kit:string{25} confirmatory_test_referred_location:string confirmatory_test_referred_appointment:datetime confirmatory_test_referred_location_other:string indeterminate_test_option:string{25} indeterminate_test_result:string indeterminate_test_referred_to:string urine_to_test:string{10} urine_to_test_refusal_reason:string urine_to_test_refusal_reason_other:string notes:text
 ```
+
+Changing some of these fields to use integer codes rather that the answer itself.
+
+
+```ruby
+RailsUser.create(:login => 'test', :password => 'test123!', :password_confirmation =>'test123!')
+```
+
+
 
 
