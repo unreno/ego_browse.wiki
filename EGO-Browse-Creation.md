@@ -39,6 +39,13 @@ rails generate scaffold ContactInformation first_name:string middle_name:string 
 rails generate model RailsUser login:string crypted_password:string password_salt:string persistence_token:string single_access_token:string perishable_token:string login_count:integer failed_login_count:integer last_request_at:datetime current_login_at:datetime last_login_at:datetime current_login_ip:string last_login_ip:string
 
 rails generate scaffold TestingFacilitation date_of_visit:date participant_id:string staff_person:string agree_to_use_home_test_kit_at_site:string{10} agree_to_use_home_test_kit_at_site_refusal_reason:string agree_to_take_test_kit_home:string{10} agree_to_take_test_kit_home_refusal_reason:string agree_to_tell_result_of_home_test_kit:string{10} agree_to_tell_result_of_home_test_kit_refusal_reason:string result_of_home_test_kit:string{25} confirmatory_test_referred_location:string confirmatory_test_referred_appointment:datetime confirmatory_test_referred_location_other:string indeterminate_test_option:string{25} indeterminate_test_result:string indeterminate_test_referred_to:string urine_to_test:string{10} urine_to_test_refusal_reason:string urine_to_test_refusal_reason_other:string notes:text
+
+rails generate scaffold InterviewNote participant_id:string interview_date:date interview_notes:text process_notes:text
+
+rails generate scaffold AlterReferralSheet ego_id:string
+
+rails generate model AlterReferral alter_referral_sheet:reference plan_to_refer:boolean first_name:string last_initial:char last_4_cell:string{4} date_of_alter_interview:date alter_id:string date_ego_notified:date date_ego_paid:date
+
 ```
 
 Changing some of these fields to use integer codes rather that the answer itself.
