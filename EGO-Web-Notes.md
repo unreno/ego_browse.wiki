@@ -1,4 +1,7 @@
 
+## EGO Web Notes
+
+
 The EGO Web database contains the following tables.
 
 ```SQL
