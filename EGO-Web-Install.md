@@ -40,6 +40,17 @@ upload_max_filesize = 20M
 ```
 
 
+David suggested the following ..
+```BASH
+max_input_vars = 10000
+max_execution_time = 5000
+post_max_size = 2000M
+upload_max_filesize = 2000M
+memory_limit = 3072M
+max_file_uploads = 5000
+```
+
+
 EgoWeb seems to NEED to be root app and not run in a subdir. 
 
 ```BASH
