@@ -1,4 +1,13 @@
 
+## EGO Browse Creation
+
+The following are simply notes on the initial creation.
+They hold no actual value at this time but are kept here ...
+
+
+### For Posterity's Sake
+
+
 Noted EgoWeb oddities.
 interviewId isn't always an INT.
 active isn't always an INT.

@@ -1,4 +1,12 @@
 
+## EGO Browse Install
+
+The following describes how this app was initially installed in production.
+
+
+
+
+
 This is a simple rails app. Seriously, nothing special.
 Production installation and running required the following pre-steps ...
 

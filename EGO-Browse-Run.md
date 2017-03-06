@@ -1,30 +1,18 @@
 
-Adding `export RAILS_ENV=production` to your `~/.bashrc` or `~/.bash_profile` is prefered but
-the development and production servers are set to the same so should work either way.
-This option could be set in the call as well with the option `--environment production`.
+## EGO Browse Run
 
-By default, passenger will start the app on port 3000.
-If this is OK, `--port XXX` is unnecessary.
-If it is not, specify the port.
+
+EGO Browse is currently installed in `/var/www/ego_browse/`.
+
+It has been installed as a system service and can be accesses like other system service.
+Obviously, the user doing so will need sudo access.
+
 
 ```BASH
-cd /var/www/ego_browse/
-passenger start --port XXX
-```
+sudo service ego_browse_passenger start 
 
-If you wish to run this in the background, simply add the option `--daemonize`
+sudo service ego_browse_passenger stop
 
-```BASH
-cd /var/www/ego_browse/
-passenger start --port 8080 --environment production --daemonize
-```
-
-
-
-To stop it ...
-
-```BASH
-cd /var/www/ego_browse/
-passenger stop --port XXX
+sudo service ego_browse_passenger status
 ```
 

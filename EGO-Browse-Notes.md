@@ -1,6 +1,19 @@
 
 ## EGO Browse Notes
 
+### QUICK IMPORTANT NOTE
+
+
+NEVER, EVER RUN `rake db:drop`.
+This app hijacks the EGO Web database.
+Running `rake db:migrate VERSION=0` will remove all of its migrations without touching the EGO Web tables.
+Running `rake db:drop` WILL DROP THE ENTIRE DATABASE!
+
+
+
+
+### Notes
+
 
 
 Occasional database backups ...
@@ -72,5 +85,7 @@ grep encryptionKey /var/www/html/protected/config/main.php
 ```
 
 This same value needs to be used in EGO Browse in `/var/www/ego_browse/config/mcrypt.yml`
+
+
 
 
