@@ -1,6 +1,4 @@
 
-## EGO Browse' Initial Purpose
-
 
 This app was created solely, well primarily, for the purpose of browsing the database created by EgoWeb.
 

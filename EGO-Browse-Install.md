@@ -1,6 +1,4 @@
 
-## EGO Browse Install
-
 The following describes how this app was initially installed in production.
 
 

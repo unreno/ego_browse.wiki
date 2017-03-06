@@ -1,6 +1,4 @@
 
-## EGO Browse Creation
-
 The following are simply notes on the initial creation.
 They hold no actual value at this time but are kept here ...
 

@@ -1,6 +1,4 @@
 
-##	EGO Web Bugs
-
 ###	EGO Web Question Option other specify text not properly exported / imported
 
 Create new study, with intro, and save.

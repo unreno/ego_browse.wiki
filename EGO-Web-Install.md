@@ -1,8 +1,6 @@
 
-##	EgoWeb Mac Installation
 
-
-Locally, to get egoweb to run I ...
+Locally, to get egoweb to run on my Mac, I ...
 
 `sudo port install php70 php70-apache2handler php70-mcrypt php70-mysql`
 

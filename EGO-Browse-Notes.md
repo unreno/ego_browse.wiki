@@ -1,6 +1,4 @@
 
-## EGO Browse Notes
-
 ### QUICK IMPORTANT NOTE
 
 

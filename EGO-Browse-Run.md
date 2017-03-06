@@ -1,6 +1,4 @@
 
-## EGO Browse Run
-
 
 EGO Browse is currently installed in `/var/www/ego_browse/`.
 
