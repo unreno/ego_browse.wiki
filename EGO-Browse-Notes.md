@@ -10,7 +10,7 @@ Running `rake db:drop` WILL DROP THE ENTIRE DATABASE!
 
 
 
-### Notes
+#### Notes
 
 
 
@@ -83,6 +83,43 @@ grep encryptionKey /var/www/html/protected/config/main.php
 ```
 
 This same value needs to be used in EGO Browse in `/var/www/ego_browse/config/mcrypt.yml`
+
+
+
+
+
+####	Worst Case Scenario
+
+
+The rails user passwords are only needed for accessing rails resources through the rails app.
+Outside of the app, they serve no purpose. The users can be recreated with new passwords and without repercussion.
+The exported rails data are not encrypted.
+The EGO Web XML or CSV files do not contain encrypted data.
+
+However, the mysql dump files will contain encrypted data fields from the EGO Web app.
+In order to access them, the encrypting ego web's encryption key will be required.
+
+So having, the mysqldump file, the encryption key and knowledge of how to use it should provide full access to the dataset.
+
+However, since the system administrator will likely be abducted by aliens and one wants access to the ongoing dataset, the project owner should maintain a current copy of the following items, so that an educated linux administrator should be able to provide.
+*	The server's name / ip address
+*	root user or sudo user's username and password
+*	path / location of ???
+*	mysql root, and other, password
+	*	although these will be in the ego web app, rails app and ~/.my.cnf
+*	any required ssh keys
+*	the ego web encryption key
+	*	in the ego web app and rails app configurations
+*	the current ego web version with any noted manual patches (although getting old versions is unlikely)
+	*	not sure exactly why, but couldn't hurt
+
+
+
+
+
+
+
+
 
 
 
