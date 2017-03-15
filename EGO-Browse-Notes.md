@@ -87,6 +87,21 @@ This same value needs to be used in EGO Browse in `/var/www/ego_browse/config/mc
 
 
 
+####	Make the dbdumps files inaccessible by users other than ruby or root.
+
+
+
+```BASH
+chmod 600 ~/dbdumps/
+
+setfacl -d -m o::--- ~/dbdumps/
+setfacl -d -m g::--- ~/dbdumps/
+
+getfacl ~/dbdumps/
+```
+
+
+
 
 ####	Worst Case Scenario
 
