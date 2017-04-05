@@ -81,3 +81,21 @@ mysqldump egoweb | gzip > "$dump_dir/$(date '+%Y%m%d%H%M%S').egoweb.sql.gz"
 umount $mount_point
 ```
 
+##	Restore
+
+To restore the EGO Web app and database on some completely new machine...
+
+*	The machine will need to have apache, mysql and php installed
+*	Copy and unarchive the latest ego web app from "DOTS Global/Data/app_backups" to Apache's DocumentRoot
+	*	Likely /var/www/html or /opt/local/apache2/htdocs
+*	Load the latest copy database from "DOTS Global/Data/dbdumps"
+	*	mysql -u root egoweb < LATEST_DUMP.sql
+*	Done
+
+
+
+
+
+
+
+
