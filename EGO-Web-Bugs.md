@@ -13,3 +13,9 @@
 *	HOWEVER, the id in the otherSpecifyText WILL NOT.
 
 
+*	Other EgoWeb oddities
+	*	interviewId isn't always an INT
+	*	active isn't always an INT
+	*	interviewers table has interviewerId
+
+
