@@ -1,5 +1,6 @@
 * [[Home]]
 *	[System Notes](System-Notes)
+*	[Other Specify Text](Other-Specify-Text)
 *	[EGO Web Install](EGO-Web-Install)
 *	[EGO Web Notes](EGO-Web-Notes)
 *	[EGO Web Bugs](EGO-Web-Bugs)
