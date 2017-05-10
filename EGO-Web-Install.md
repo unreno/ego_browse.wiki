@@ -76,3 +76,35 @@ Boom.
 
 In production, ego_web is in `/var/www/html/`
 
+
+
+
+
+
+
+###	WolfCloud Prod install
+
+
+```BASH
+sudo apt install libapache2-mod-php
+
+sudo vi /etc/apache2/apache2.conf
+<Directory /var/www/>
+	AllowOverride All	#	change from None to All
+</Directory>
+
+
+cd /etc/apache2/mods-enabled/
+sudo ln -s ../mods-available/rewrite.load 
+
+
+sudo mysql -u root
+SET PASSWORD FOR 'egowebuser'@'localhost' = PASSWORD('THE ACTUAL PASSWORD');
+quit
+
+
+
+sudo service apache2 restart
+```
+
+
