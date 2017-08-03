@@ -16,6 +16,7 @@ Rather than update our EGO Web, we created another version of EGO Web running on
 	* cloned the latest ego web github repository
 	* effectively ran the app/initialize.sh script
 	* copied the encryptionKey from the old to the new app/protected/config/main.php
+	* MAY ALSO HAVE TO COPY THE DATABASE PASSWORD. Depends on how set up.
 	* imported the production database with
 	* mysql -u root egoweb < <(zcat 20170329152705.egoweb.sql.gz)
 	* updated this new development copy of the database with 2 apparently needed fields
